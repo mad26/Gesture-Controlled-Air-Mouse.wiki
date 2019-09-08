@@ -9,3 +9,4 @@ The concept behind this Wireless 3D Air Mouse is very simple, we will use an acc
 * Pushbuttons
 * Python Installed computer
 
+![Circuit diagram](https://circuitdigest.com/fullimage?i=circuitdiagram_mic/Circuit-Diagram-for-DIY-Gesture-Controlled-Arduino-based-Air-Mouse-using-Accelerometer.png)
